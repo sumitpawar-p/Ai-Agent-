@@ -1,0 +1,38 @@
+@import "tailwindcss";
+@import "@fontsource-variable/bricolage-grotesque";
+@import "@fontsource-variable/instrument-sans";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --background:#ffffff; --foreground:#0e1b3d; --card:#ffffff; --muted:#f4f6fb; --muted-foreground:#56607d;
+  --border:#e1e5f0; --primary:#2f4be0; --primary-foreground:#ffffff; --accent:#eaeefc;
+  --highlight:#ffe58a; --highlight-foreground:#0e1b3d; --success:#0b7a60; --danger:#c22b45; --warning:#93600a;
+}
+.dark {
+  --background:#0a1128; --foreground:#e9edfb; --card:#101a38; --muted:#142045; --muted-foreground:#a0abcd;
+  --border:#243159; --primary:#8b9dff; --primary-foreground:#0a1128; --accent:#1c2a58;
+  --highlight:#f2cf4a; --highlight-foreground:#0a1128; --success:#4fd1ae; --danger:#ff8095; --warning:#f0b955;
+}
+@theme inline {
+  --color-background:var(--background); --color-foreground:var(--foreground); --color-card:var(--card);
+  --color-muted:var(--muted); --color-muted-foreground:var(--muted-foreground); --color-border:var(--border);
+  --color-primary:var(--primary); --color-primary-foreground:var(--primary-foreground); --color-accent:var(--accent);
+  --color-highlight:var(--highlight); --color-highlight-foreground:var(--highlight-foreground);
+  --color-success:var(--success); --color-danger:var(--danger); --color-warning:var(--warning);
+  --font-sans:"Instrument Sans Variable", system-ui, sans-serif;
+  --font-display:"Bricolage Grotesque Variable", system-ui, sans-serif;
+}
+@layer base {
+  * { border-color: var(--border); }
+  body { background: var(--background); color: var(--foreground); font-family: var(--font-sans); -webkit-font-smoothing: antialiased; }
+  h1,h2,h3 { font-family: var(--font-display); letter-spacing:-0.02em; text-wrap: balance; }
+  :focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
+  button:not(:disabled), select { cursor: pointer; }
+}
+.mark { background: linear-gradient(var(--highlight), var(--highlight)) no-repeat 0 0 / 0% 100%; transition: background-size .7s ease, color .3s; border-radius: 3px; box-decoration-break: clone; }
+.mark-on { background-size: 100% 100%; color: var(--highlight-foreground); }
+@keyframes blink { 0%,80%,100% { opacity:.25 } 40% { opacity:1 } }
+.dot { animation: blink 1.2s infinite; }
+@keyframes pop { from { opacity:0; transform: translateY(8px) scale(.98) } }
+.pop { animation: pop .18s ease-out; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
