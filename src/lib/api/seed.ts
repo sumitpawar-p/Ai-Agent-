@@ -10,6 +10,7 @@ const agent = (a: Partial<Agent> & Pick<Agent, "id" | "name" | "description">): 
 export function seed() {
   const now = Date.now();
   const agents: Agent[] = [
+    agent({ id: "agt_snr", name: "SNR Electronics assistant", description: "Pump starters, control panels, controllers, timers and company details.", color: "#164568", welcome: "Hello! I can help with SNR Electronics products, offices and contact details.", suggestions: ["Show water level controllers", "Starter for 1.5 HP single phase", "Tell me about CPT-16", "Pune office address"], instructions: "Answer only from the SNR knowledge base. Never guess ratings, price, stock or warranty. Refer wiring and fault questions to a qualified technician.", domains: ["snrelectronics.in"] }),
     agent({ id: "agt_admissions", name: "Admissions assistant", description: "Fees, courses and admission dates for the college website.", welcome: "Hello! Ask me about courses, fees or admissions.", suggestions: ["What is the B.Tech fee?", "When do admissions close?", "Is there a hostel?"], domains: ["college.example"] }),
     agent({ id: "agt_catalogue", name: "Product catalogue agent", description: "Specifications and lead times for industrial pumps.", model: "GPT", color: "#0b7a60", suggestions: ["Which pump handles 40 m head?", "What is the lead time?"] }),
     agent({ id: "agt_support", name: "Store support", description: "Orders, returns and delivery questions.", model: "Gemini", enabled: false, color: "#93600a" }),
@@ -17,6 +18,7 @@ export function seed() {
   const src = (id: string, agentId: string, name: string, type: Source["type"], size: number, chunks: number, age: number, status: Source["status"] = "indexed"): Source =>
     ({ id, agentId, name, type, size, chunks, status, addedAt: now - age * day });
   const sources: Source[] = [
+    src("src_snr", "agt_snr", "SNR_Electronics_Knowledge_Base_with_Product_Images.html", "html", 42_000, 50, 0),
     src("src_1", "agt_admissions", "Admission brochure 2027.pdf", "pdf", 4_200_000, 214, 12),
     src("src_2", "agt_admissions", "Fee structure.docx", "docx", 180_000, 18, 10),
     src("src_3", "agt_admissions", "https://college.example/hostel", "url", 0, 9, 6),
