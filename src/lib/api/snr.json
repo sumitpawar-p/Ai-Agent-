@@ -1,0 +1,221 @@
+{
+ "facts": {
+  "Company name": "SNR Electronics",
+  "Established": "1996",
+  "Partners / contact persons": "Mr. Dharmendra Khilare and Mr. Rajesh Kesare",
+  "Business nature": "Manufacturer, exporter and supplier; homepage also describes wholesaler and retailer activities",
+  "Market coverage": "Worldwide (as stated on company profile)",
+  "Employee range": "20–50 (website company snapshot)",
+  "Manufacturing infrastructure": "Company profile states a manufacturing unit spread over 45,000 sq. metres and equipped with modern machines and tools",
+  "Main product families": "Pump starters, three-phase control panels, auto switches, water-level controllers, timers, meters and related motor-control electronics",
+  "GSTIN": "27AAPFS6936G1ZM",
+  "Website": "https://www.snrelectronics.in/",
+  "Email": "snrelectronics@yahoo.com",
+  "Main manufacturing / registered contact address": "19/13, Kupwad MIDC, Bamnoli Road, Opp. Shah Precicast, Bamnoli, Kupwad, Sangli, Maharashtra – 416436, India",
+  "Phone": "+91-233-2644699; +91-233-2644698",
+  "Mobile": "+91-9422409795",
+  "Fax": "+91-233-2330699",
+  "Pune office": "SNR Electronics, Shree Building, 814, near Gadikhana, Shukrawar Peth, Pune – 411002. Phone: 020-24497908. Mobile: 9764779794.",
+  "Sangli office": "Office No. 4 & 5, First Floor, Onkar Pride Apartment, Venkatesh Chowk, Panchamukhi Maruti Road, Ram Mandir, Sangli, Maharashtra – 416416. Contact: 0233-2330699; Mobile: 9422409795."
+ },
+ "products": [
+  {
+   "name": "Snr /IP/20HP /50HP. Pump Control Panels",
+   "category": "3 Phase Control Panels",
+   "details": "Microcontroller-based panel for three-phase submersible/monoblock pumps; also listed for fire-fighting motor pumps and gram-panchayat water-supply schemes. Automatic start after configurable 1/3/5-minute delay; low-voltage operation (250 V stated); auto/manual mode; status indicators; 3-pole MCB; digital ampere/voltmeter; IP54 enclosure. Water-level controller and other facilities can be added as required.",
+   "image": "https://2.wlimg.com/product_images/bc-small/2025/7/3080364/snr-ip-20hp-50hp-pump-control-panels-1752124447-8134559.jpeg"
+  },
+  {
+   "name": "SNR/3PH/ALT-2(RLY) Three Phase Pump Control Panel",
+   "category": "3 Phase Control Panels",
+   "details": "Alternate pump operating panel for 1-phase and 3-phase pumps. Microcontroller-based; two separate contactors; auto/manual/bypass facility; input timer for alternation; sequential pump operation in auto mode; separate ON/OFF switches for Pump 1 and Pump 2. Page lists 220 V and stainless-steel material.",
+   "image": "https://2.wlimg.com/product_images/bc-small/2025/7/3080364/snr-3ph-alt-2-rly-three-phase-pump-control-panel-1752126358-8191734.jpeg"
+  },
+  {
+   "name": "Snr/IP 2007 3 PH. Control Panel",
+   "category": "3 Phase Control Panels",
+   "details": "Listed in the 3-phase control-panel category. Individual specifications were not available in the catalogue extract.",
+   "image": "https://2.wlimg.com/product_images/bc-small/2025/7/3080364/snr-ip-2007-3-ph-control-panel-1752125833-8191711.jpeg"
+  },
+  {
+   "name": "Snr/IP/dms (Rly) 3 PH. Control Panel",
+   "category": "3 Phase Control Panels",
+   "details": "Listed in the 3-phase control-panel category. Individual specifications were not available in the catalogue extract.",
+   "image": "https://2.wlimg.com/product_images/bc-small/2025/7/3080364/snr-ip-dms-rly-3-ph-control-panel-1752126154-8191728.jpeg"
+  },
+  {
+   "name": "Three Phase Control Panel",
+   "category": "3 Phase Control Panels",
+   "details": "Listed in the 3-phase control-panel category. Individual specifications were not available in the catalogue extract.",
+   "image": "https://2.wlimg.com/product_images/bc-small/2025/7/3080364/three-phase-control-panel-1752124571-8134575.jpeg"
+  },
+  {
+   "name": "Three Phase Pump Control Panel",
+   "category": "3 Phase Control Panels",
+   "details": "Listed in the 3-phase control-panel category. Individual specifications were not available in the catalogue extract.",
+   "image": "https://2.wlimg.com/product_images/bc-small/2025/7/3080364/single-phase-three-phase-pump-control-panel-1752124299-8134537.jpeg"
+  },
+  {
+   "name": "(Snr/owidmc/wlc/as) 1Ph Openwell Submersible Pump Starter",
+   "category": "Single Ph Openwell & Sub Starters",
+   "details": "Microcontroller-based starter for openwell submersible pumps, 0.5–2 HP. Digital ammeter and voltage indication; settable dry-run restart timer; settable dry-run overload protection; two-tank water-level-controller facility on WLC/AS version; auto/manual facility.",
+   "image": "https://2.wlimg.com/product_images/bc-small/2025/7/3080364/snr-owidmc-wlc-as-1ph-openwell-submersible-pump-1752062572-8134405.jpeg"
+  },
+  {
+   "name": "MCB Type Submersible Pump Starter Panel",
+   "category": "Single Ph Openwell & Sub Starters",
+   "details": "Listed as an MCB-type submersible pump starter panel. Detailed specifications not available in captured catalogue text.",
+   "image": "https://2.wlimg.com/product_images/bc-small/2025/7/3080364/mcb-type-submersible-pump-starter-panel-1752062667-8134488.jpeg"
+  },
+  {
+   "name": "Snr /mk/bch. 2Ph. Submersible Pump Starter",
+   "category": "Single Ph Openwell & Sub Starters",
+   "details": "Microcontroller-based starter for 2-phase submersible pumps up to 7.5 HP. Auto start with capacitor-cut facility; IDMT overload trip; dry-run trip time listed as 10 seconds.",
+   "image": "https://2.wlimg.com/product_images/bc-small/2025/7/3080364/snr-mk-bch-2ph-submersible-pump-starter-1752062757-8134437.jpeg"
+  },
+  {
+   "name": "SNR/EP/2007/DMC Submersible Pump Starter",
+   "category": "Single Ph Openwell & Sub Starters",
+   "details": "Listed as a submersible pump starter. Detailed specifications not available in captured catalogue text.",
+   "image": "https://2.wlimg.com/product_images/bc-small/2025/7/3080364/snr-ep-2007-dmc-submersible-pump-starter-1752063302-8190857.jpeg"
+  },
+  {
+   "name": "SNR/EP2007 Submersible Pump Starter",
+   "category": "Single Ph Openwell & Sub Starters",
+   "details": "Listed as a submersible pump starter. Detailed specifications not available in captured catalogue text.",
+   "image": "https://2.wlimg.com/product_images/bc-small/2025/7/3080364/snr-ep2007-submersible-pump-starter-1752063039-8190846.jpeg"
+  },
+  {
+   "name": "Snr/MCB/DG Submersible Pump Starter",
+   "category": "Single Ph Openwell & Sub Starters",
+   "details": "Listed as a submersible pump starter. Detailed specifications not available in captured catalogue text.",
+   "image": "https://2.wlimg.com/product_images/bc-small/2025/7/3080364/snr-mcb-dg-submersible-pump-starter-1752063644-8190878.jpeg"
+  },
+  {
+   "name": "SNR/MK/BCH/DG/AS-3 & 5 Submersible Pump Starter",
+   "category": "Single Ph Openwell & Sub Starters",
+   "details": "Listed as a submersible pump starter. Detailed specifications not available in captured catalogue text.",
+   "image": "https://2.wlimg.com/product_images/bc-small/2025/7/3080364/snr-mk-bch-dg-as-3-amp-5-submersible-pump-starter-1752064085-8190906.jpeg"
+  },
+  {
+   "name": "Snr /as/ 9000A Auto Switch",
+   "category": "Auto Switch & Mobile Auto",
+   "details": "Microcontroller-based auto switch. Website lists 220–460 VAC, 50 Hz and dry-run trip timing of 7 seconds. Product page describes protection from voltage unbalance and single phasing, low-voltage operation from 200 V, timer/OK/SPP indications and auto/manual facility. Note: homepage lists application as 3-phase 3–30 HP; detailed page text also references 3–7.5 HP DOL applications. Confirm exact model range with SNR.",
+   "image": "https://2.wlimg.com/product_images/bc-small/2025/7/3080364/snr-as-9000a-microcontroller-1752122750-8134085.jpeg"
+  },
+  {
+   "name": "Snr /as/ 9001 Auto Switch",
+   "category": "Auto Switch & Mobile Auto",
+   "details": "Homepage lists microcontroller type, industrial application, silicon material and 220–460 VAC, 50 Hz. SPP trip-time field is incomplete on the homepage.",
+   "image": "https://2.wlimg.com/product_images/bc-small/2025/7/3080364/snr-as-9001-microcontroller-1752122925-8134061.jpeg"
+  },
+  {
+   "name": "SNR/AS/2001R/DG Auto Switch",
+   "category": "Auto Switch & Mobile Auto",
+   "details": "Homepage lists microcontroller-based operation for 3-phase 1–7.5 HP DOL openwell, submersible and monoblock pump sets; 220–460 VAC, 50 Hz; dry-run trip timing 7 seconds.",
+   "image": "https://2.wlimg.com/product_images/bc-small/2025/7/3080364/snr-as-2001r-dg-microcontroller-1752123083-8134099.jpeg"
+  },
+  {
+   "name": "SNR/AS/9005 Auto Switch",
+   "category": "Auto Switch & Mobile Auto",
+   "details": "Homepage lists India as country of origin, microcontroller type, electrical-device application, electric power source and 4-second trip-time delay.",
+   "image": "https://2.wlimg.com/product_images/bc-small/2025/7/3080364/snr-as-9005-microcontroller-1752123304-8134114.jpeg"
+  },
+  {
+   "name": "Snr/msu/PG Auto Switch",
+   "category": "Auto Switch & Mobile Auto",
+   "details": "Listed in the Auto Switch & Mobile Auto category. Detailed specifications not available in captured catalogue text.",
+   "image": "https://2.wlimg.com/product_images/bc-small/2025/7/3080364/snr-msu-pg-microcontroller-1752121742-8191516.jpeg"
+  },
+  {
+   "name": "SNR/MSU/PG/4G Auto Switch",
+   "category": "Auto Switch & Mobile Auto",
+   "details": "Listed in the Auto Switch & Mobile Auto category. Detailed specifications not available in captured catalogue text.",
+   "image": "https://2.wlimg.com/product_images/bc-small/2025/7/3080364/snr-msu-pg-4g-microcontroller-1752121840-8191519.jpeg"
+  },
+  {
+   "name": "Snr /WLC/-A Water Level Controller",
+   "category": "Water Level Controller",
+   "details": "Microcontroller-based controller for ground/overhead tanks with 1-phase monoblock and openwell pumps. Overload and dry-run protection; separate overload/tank-full/tank-empty indications; corrosion-free float or stainless sensor; auto/manual facility.",
+   "image": "https://2.wlimg.com/product_images/bc-small/2025/7/3080364/snr-wlc-a-water-level-controller-1752059971-8134614.jpeg"
+  },
+  {
+   "name": "Snr WLI/22 Water Level Indicator",
+   "category": "Water Level Controller",
+   "details": "Listed as a water-level indicator. Individual detailed specifications not available in captured catalogue text.",
+   "image": "https://2.wlimg.com/product_images/bc-small/2025/7/3080364/snr-wli-22-water-level-indicator-1752060050-8134654.jpeg"
+  },
+  {
+   "name": "Snr/as/rdma/wlc Water Level Controller",
+   "category": "Water Level Controller",
+   "details": "Listed as a water-level controller. Detailed specifications not available in captured catalogue text.",
+   "image": "https://2.wlimg.com/product_images/bc-small/2025/7/3080364/snr-as-rdma-wlc-water-level-controller-1752060848-8190734.jpeg"
+  },
+  {
+   "name": "Snr/mpu/ow/DG/nal Water Level Controller",
+   "category": "Water Level Controller",
+   "details": "Listed as a water-level controller. Detailed specifications not available in captured catalogue text.",
+   "image": "https://2.wlimg.com/product_images/bc-small/2025/7/3080364/snr-mpu-ow-dg-nal-water-level-controller-1752061572-8190768.jpeg"
+  },
+  {
+   "name": "SNR/WLC-FS1Ph Water Level Controller",
+   "category": "Water Level Controller",
+   "details": "Listed as a 1-phase water-level controller. Detailed specifications not available in captured catalogue text.",
+   "image": "https://2.wlimg.com/product_images/bc-small/2025/7/3080364/snr-wlc-fs1ph-water-level-controller-1752060411-8190722.jpeg"
+  },
+  {
+   "name": "2 PH./3 PH. Changeover Switches",
+   "category": "Timers and Meters",
+   "details": "Listed in Timers and Meters. Detailed specifications not available in captured catalogue text.",
+   "image": "https://2.wlimg.com/product_images/bc-small/2025/7/3080364/2-ph-3-ph-changeover-switches-1752128219-8134607.jpeg"
+  },
+  {
+   "name": "Snr /cpt /16 Cyclic Programmable Timer",
+   "category": "Timers and Meters",
+   "details": "Cyclic programmable timer for agriculture and industrial automation. Digital LED time indication; ON and OFF settings from 1 second to 999 seconds and 1 minute to 999 minutes. Website lists 3-phase 220–440 VAC, 50 Hz and 1-phase 160–240 VAC, 30 A.",
+   "image": "https://2.wlimg.com/product_images/bc-small/2025/7/3080364/snr-cpt-16-cyclic-programmable-timer-1752128399-8134209.jpeg"
+  },
+  {
+   "name": "SNR/2-3 P D/r Changeover Switches",
+   "category": "Timers and Meters",
+   "details": "Listed in Timers and Meters. Detailed specifications not available in captured catalogue text.",
+   "image": "https://2.wlimg.com/product_images/bc-small/2025/7/3080364/snr-2-3-p-d-r-changeover-switches-1752129270-8191901.jpeg"
+  },
+  {
+   "name": "SNR/2-3 PD/r Changeover Switches",
+   "category": "Timers and Meters",
+   "details": "Listed in Timers and Meters. Detailed specifications not available in captured catalogue text.",
+   "image": "https://2.wlimg.com/product_images/bc-small/2025/7/3080364/snr-2-3-pd-r-changeover-switches-1752129412-8191909.jpeg"
+  },
+  {
+   "name": "SNR/DGAV3 3 Phase Digital Meter",
+   "category": "Timers and Meters",
+   "details": "Listed as a 3-phase digital meter. Homepage product listing describes digital meter display; detailed accuracy/range specifications not captured.",
+   "image": "https://2.wlimg.com/product_images/bc-small/2025/7/3080364/snr-dgav3-3-phase-digital-meter-1752128996-8191878.jpeg"
+  },
+  {
+   "name": "Snr/dol. Unique Dol Starter",
+   "category": "Timers and Meters",
+   "details": "Listed as a DOL starter. Detailed specifications not available in captured catalogue text.",
+   "image": "https://2.wlimg.com/product_images/bc-small/2025/7/3080364/snr-dol-unique-dol-starter-1752128551-8134753.jpeg"
+  },
+  {
+   "name": "Snr/nvc Unique No Volt Coil",
+   "category": "Timers and Meters",
+   "details": "Listed as a no-volt coil for motor starters. Detailed specifications not available in captured catalogue text.",
+   "image": "https://2.wlimg.com/product_images/bc-small/2025/7/3080364/snr-nvc-unique-no-volt-coil-1752128790-8191861.jpeg"
+  },
+  {
+   "name": "SNR/ROBOT-2 Programmable Timer Switches",
+   "category": "Timers and Meters",
+   "details": "Listed as programmable timer switches. Detailed specifications not available in captured catalogue text.",
+   "image": "https://2.wlimg.com/product_images/bc-small/2025/7/3080364/snr-robot-2-programmable-timer-switches-1752129621-8191921.jpeg"
+  },
+  {
+   "name": "SNR/ROBOT/2010 Microcontroller",
+   "category": "Timers and Meters",
+   "details": "Listed as a microcontroller product in the Timers and Meters category. Detailed specifications not available in captured catalogue text.",
+   "image": "https://2.wlimg.com/product_images/bc-small/2025/7/3080364/snr-robot-2010-microcontroller-1752129829-8191938.jpeg"
+  }
+ ]
+}

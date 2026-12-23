@@ -50,7 +50,7 @@ export async function* httpStream(agentId: string, question: string, signal?: Ab
       if (!line.startsWith("data: ")) continue;
       const data = line.slice(6).trim();
       if (data === "[DONE]") return;
-      yield JSON.parse(data) as { text?: string; source?: string };
+      yield JSON.parse(data) as { text?: string; source?: string; image?: string };
     }
   }
 }

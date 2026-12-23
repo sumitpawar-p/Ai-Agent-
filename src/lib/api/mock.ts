@@ -1,9 +1,10 @@
 import { demos } from "./demo";
+import { snrAnswer, type Reply } from "./snr";
 import { seed, type Db } from "./seed";
 import type { Api } from "./index";
 import type { Source, SourceType } from "./types";
 
-const KEY = "citewise-mock-v1";
+const KEY = "citewise-mock-v2";
 let memory: Db | null = null;
 
 function db(): Db {
@@ -66,6 +67,7 @@ export const mock: Api = {
 };
 
 export async function* mockStream(agentId: string, question: string, signal?: AbortSignal) {
+  if (agentId === "agt_snr") return yield* typeOut(snrAnswer(question), signal);
   const words = (q: string) => new Set(q.toLowerCase().match(/[a-z]{3,}/g)?.filter((w) => !["the", "what", "how", "you", "there", "does", "are", "can"].includes(w)));
   const asked = words(question);
   const pool = agentId === "agt_catalogue" ? [demos[1]] : agentId === "agt_support" ? [demos[2]] : agentId === "agt_admissions" ? [demos[0]] : [];
@@ -75,11 +77,15 @@ export async function* mockStream(agentId: string, question: string, signal?: Ab
     if (score > best.score) best = { score, answer, file: set.file };
   }
   const reply = best.answer || "I couldn't find that in this agent's knowledge base. Try one of the suggested questions, or upload a document that covers it.";
-  await wait(600);
-  for (const token of reply.split(/(?<= )/)) {
+  yield* typeOut({ text: reply, source: best.file || undefined }, signal);
+}
+
+async function* typeOut({ text, source, image }: Reply, signal?: AbortSignal) {
+  await wait(500);
+  for (const token of text.split(/(?<=\s)/)) {
     if (signal?.aborted) return;
-    await wait(45);
+    await wait(18);
     yield { text: token };
   }
-  if (best.file) yield { source: best.file };
+  if (source || image) yield { source, image };
 }

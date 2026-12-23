@@ -31,7 +31,7 @@ export function ChatWindow({ agent, onClose }: { agent: Branding; onClose?: () =
 
   const save = (list: Message[]) => {
     // Object URLs don't survive a reload, so they are not stored.
-    try { localStorage.setItem(storageKey, JSON.stringify(list.map(({ image: _, ...m }) => m))); } catch {}
+    try { localStorage.setItem(storageKey, JSON.stringify(list.map((m) => (m.image?.startsWith("blob:") ? { ...m, image: undefined } : m)))); } catch {}
   };
 
   function pick(f?: File) {
@@ -51,7 +51,7 @@ export function ChatWindow({ agent, onClose }: { agent: Branding; onClose?: () =
     const controller = (abort.current = new AbortController());
     try {
       for await (const chunk of streamReply(agent.id, question, controller.signal)) {
-        reply = { ...reply, content: reply.content + (chunk.text ?? ""), source: chunk.source ?? reply.source };
+        reply = { ...reply, content: reply.content + (chunk.text ?? ""), source: chunk.source ?? reply.source, image: chunk.image ?? reply.image };
         setMessages([...history, reply]);
       }
       if (!controller.signal.aborted) save([...history, reply]);
@@ -74,7 +74,7 @@ export function ChatWindow({ agent, onClose }: { agent: Branding; onClose?: () =
         {messages.map((m) => (
           <div key={m.id} className={m.role === "user" ? "ml-auto w-fit max-w-[85%] rounded-2xl rounded-tr-sm px-3.5 py-2.5 text-white" : "w-fit max-w-[85%] rounded-2xl rounded-tl-sm bg-muted px-3.5 py-2.5"} style={m.role === "user" ? { background: agent.color } : undefined}>
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            {m.image && <img src={m.image} alt="Attached" className="mb-2 max-h-40 rounded-lg" />}
+            {m.image && <img src={m.image} alt={m.role === "user" ? "Attached image" : "Product photo"} referrerPolicy="no-referrer" className="mb-2 max-h-40 rounded-lg bg-white" />}
             <p className="whitespace-pre-wrap break-words">{m.content}</p>
             {m.source && <p className="mt-2 flex w-fit items-center gap-1.5 rounded-md bg-highlight px-2 py-1 text-xs font-medium text-highlight-foreground"><FileText className="size-3.5" />{m.source}</p>}
           </div>
