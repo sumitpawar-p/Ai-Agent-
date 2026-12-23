@@ -51,7 +51,7 @@ export function ChatWindow({ agent, onClose }: { agent: Branding; onClose?: () =
     const controller = (abort.current = new AbortController());
     try {
       for await (const chunk of streamReply(agent.id, question, controller.signal)) {
-        reply = { ...reply, content: reply.content + (chunk.text ?? ""), source: chunk.source ?? reply.source, image: chunk.image ?? reply.image };
+        reply = { ...reply, content: reply.content + (chunk.text ?? ""), source: chunk.source ?? reply.source, image: chunk.image ?? reply.image, items: chunk.items ?? reply.items };
         setMessages([...history, reply]);
       }
       if (!controller.signal.aborted) save([...history, reply]);
@@ -76,6 +76,19 @@ export function ChatWindow({ agent, onClose }: { agent: Branding; onClose?: () =
             {/* eslint-disable-next-line @next/next/no-img-element */}
             {m.image && <img src={m.image} alt={m.role === "user" ? "Attached image" : "Product photo"} referrerPolicy="no-referrer" className="mb-2 max-h-40 rounded-lg bg-white" />}
             <p className="whitespace-pre-wrap break-words">{m.content}</p>
+            {m.items && (
+              <ul className="mt-2 space-y-1.5">
+                {m.items.map((item) => (
+                  <li key={item.label}>
+                    <button type="button" disabled={busy} onClick={() => send(item.ask)} className="flex w-full items-center gap-2.5 rounded-lg border bg-card p-2 text-left font-medium hover:border-primary disabled:opacity-60">
+                      {/* eslint-disable-next-line @next/next/no-img-element */}
+                      {item.image && <img src={item.image} alt="" loading="lazy" referrerPolicy="no-referrer" className="size-12 shrink-0 rounded-md bg-white object-contain" onError={(e) => (e.currentTarget.style.display = "none")} />}
+                      <span className="min-w-0 break-words">{item.label}</span>
+                    </button>
+                  </li>
+                ))}
+              </ul>
+            )}
             {m.source && <p className="mt-2 flex w-fit items-center gap-1.5 rounded-md bg-highlight px-2 py-1 text-xs font-medium text-highlight-foreground"><FileText className="size-3.5" />{m.source}</p>}
           </div>
         ))}

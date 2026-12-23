@@ -4,13 +4,39 @@
  */
 import data from "./snr.json";
 
-export type Reply = { text: string; source?: string; image?: string };
+export type MenuItem = { label: string; ask: string; image?: string };
+export type Reply = { text: string; source?: string; image?: string; items?: MenuItem[] };
 type Product = (typeof data.products)[number];
 
 const F = data.facts as Record<string, string>;
 const PHONE = F["Phone"], MOBILE = F["Mobile"], EMAIL = F["Email"];
 const CONTACT = `Phone: ${PHONE}\nMobile: ${MOBILE}\nEmail: ${EMAIL}`;
 const SRC = "SNR knowledge base";
+
+/** Menu shown to customers: friendly label -> category name in the knowledge base. */
+const menu: [string, string][] = [
+  ["Pump starters", "Single Ph Openwell & Sub Starters"],
+  ["Three-phase control panels", "3 Phase Control Panels"],
+  ["Auto switches", "Auto Switch & Mobile Auto"],
+  ["Water-level controllers", "Water Level Controller"],
+  ["Timers and meters", "Timers and Meters"],
+];
+
+const productMenu = (): Reply => ({
+  text: "SNR product range. Tap a category to see its products:",
+  items: menu.map(([label], i) => ({ label: `${i + 1}. ${label}`, ask: label })),
+  source: SRC,
+});
+
+function productList(category: string): Reply {
+  const list = data.products.filter((p) => p.category === category);
+  const label = menu.find(([, c]) => c === category)?.[0] ?? category;
+  return {
+    text: `${label} (${list.length}). Tap a product to see its details:`,
+    items: list.map((p, i) => ({ label: `${i + 1}. ${p.name}`, ask: p.name, image: p.image })),
+    source: `${SRC}: ${category}`,
+  };
+}
 
 const squash = (s: string) => s.toLowerCase().replace(/[^a-z0-9]/g, "");
 
@@ -61,6 +87,13 @@ function forPower(hp: number, q: string): Reply {
 
 export function snrAnswer(question: string): Reply {
   const q = question.toLowerCase();
+
+  // Menu taps send the exact category or product name.
+  const tapped = menu.find(([label]) => label.toLowerCase() === q);
+  if (tapped) return productList(tapped[1]);
+  const exact = data.products.find((p) => p.name.toLowerCase() === q);
+  if (exact) return show(exact);
+
   const product = byName(q);
 
   if (/wiring|\bwire\b|install|repair|fault|not (working|starting)|problem|shock|spark|burn|trip(ping|s)\b|how to connect/.test(q))
@@ -87,12 +120,8 @@ export function snrAnswer(question: string): Reply {
   if (hp) return forPower(Number(hp[1]), q);
 
   const category = categories.find(([re]) => re.test(q))?.[1];
-  if (category) {
-    const list = data.products.filter((p) => p.category === category);
-    return { text: `${category} (${list.length}):\n${list.map((p) => `• ${p.name}`).join("\n")}\n\nAsk me about any model for details and its photo.`, image: list[0].image, source: `${SRC}: ${category}` };
-  }
-  if (/product|catalogue|catalog|what do you (sell|make)/.test(q))
-    return { text: `SNR makes ${F["Main product families"]}. Ask about control panels, starters, auto switches, water level controllers, or timers and meters.`, source: SRC };
+  if (category) return productList(category);
+  if (/product|catalogue|catalog|what do you (sell|make)/.test(q)) return productMenu();
 
   return { text: `I couldn't find that in SNR's knowledge base. Try a model name or a product type, or contact SNR.\n${CONTACT}` };
 }

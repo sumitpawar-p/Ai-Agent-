@@ -4,7 +4,7 @@ import { seed, type Db } from "./seed";
 import type { Api } from "./index";
 import type { Source, SourceType } from "./types";
 
-const KEY = "citewise-mock-v2";
+const KEY = "citewise-mock-v3";
 let memory: Db | null = null;
 
 function db(): Db {
@@ -80,12 +80,12 @@ export async function* mockStream(agentId: string, question: string, signal?: Ab
   yield* typeOut({ text: reply, source: best.file || undefined }, signal);
 }
 
-async function* typeOut({ text, source, image }: Reply, signal?: AbortSignal) {
+async function* typeOut({ text, source, image, items }: Reply, signal?: AbortSignal) {
   await wait(500);
   for (const token of text.split(/(?<=\s)/)) {
     if (signal?.aborted) return;
     await wait(18);
     yield { text: token };
   }
-  if (source || image) yield { source, image };
+  if (source || image || items) yield { source, image, items };
 }

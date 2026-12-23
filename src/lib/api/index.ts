@@ -28,6 +28,6 @@ export type Api = {
 };
 
 export const api: Api = usingMock ? mock : http;
-export const streamReply: (agentId: string, question: string, signal?: AbortSignal) => AsyncGenerator<{ text?: string; source?: string; image?: string }> =
+export const streamReply: (agentId: string, question: string, signal?: AbortSignal) => AsyncGenerator<{ text?: string; source?: string; image?: string; items?: import("./types").MenuItem[] }> =
   usingMock ? mockStream : httpStream;
 export * from "./types";
